@@ -107,7 +107,6 @@ This is a coursework simulation using ideal components, a resistive load and an 
 
 ## Credits
 
-Group 1 – Halah Alshabo and Tessa Ann Josy, ECE 5754, Virginia Tech.
+Halah Alshabo and Tessa Ann Josy, ECE 5754, Virginia Tech.
 
-Project report: *Feedback Voltage Regulation of a DC-DC Buck Converter for EV Charging Applications*.
 
